@@ -1,0 +1,40 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Fear & Greed: Dry Run",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "fear_greed_agent.main",
+      "args": ["--dry-run"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Fear & Greed: Live Check (Alert Only If Extreme)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "fear_greed_agent.main",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Fear & Greed: Force Test Email",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "fear_greed_agent.main",
+      "args": ["--force-email"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Fear & Greed: 12-Month Plots (Open in Browser)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "fear_greed_agent.plotter",
+      "args": ["--months", "12", "--open"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
